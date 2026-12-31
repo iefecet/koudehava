@@ -1,20 +1,20 @@
-🗓 31 Aralık 2026, Perşembe - 14:18 - KOÜ'de Hava
+🗓 31 Aralık 2026, Perşembe - 15:15 - KOÜ'de Hava
 
 🔆 En ılık: Karamürsel 13°C
-❄️ En serin: Umuttepe 10°C
+❄️ En serin: Yuvacık 10°C
 ☔ Bugün yağış beklenmiyor.
 
 Yerleşke yerleşke detaylar için kaydır 👉
 
-• Umuttepe: 2° / 10° · Parçalı bulutlu
-• Körfez: 4° / 11° · Kapalı
-• Anıtpark: 3° / 12° · Puslu
-• Arslanbey: 2° / 11° · Kapalı
-• Hereke Borusan: 5° / 12° · Parçalı bulutlu
-• Değirmendere: 4° / 11° · Kapalı
-• Karamürsel: 5° / 13° · Parçalı bulutlu
-• Derbent: 3° / 12° · Kapalı
-• Gölcük: 3° / 10° · Kapalı
+• Umuttepe: 2° / 11° · Kapalı
+• Körfez: 4° / 12° · Parçalı bulutlu
+• Anıtpark: 3° / 13° · Puslu
+• Arslanbey: 2° / 11° · Parçalı bulutlu
+• Hereke Borusan: 5° / 12° · Az bulutlu
+• Değirmendere: 4° / 12° · Parçalı bulutlu
+• Karamürsel: 5° / 13° · Az bulutlu
+• Derbent: 3° / 13° · Parçalı bulutlu
+• Gölcük: 3° / 11° · Parçalı bulutlu
 • Kandıra: 0° / 12° · Puslu
 
 Veri: Open-Meteo
